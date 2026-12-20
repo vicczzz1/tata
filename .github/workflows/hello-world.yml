@@ -2,6 +2,8 @@ name: Hello world
 
 on: [push, pull_request]
 
+permissions: {}
+
 jobs:
   hello-world:
     runs-on: ubuntu-latest
