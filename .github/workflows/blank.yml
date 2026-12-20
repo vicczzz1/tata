@@ -27,5 +27,5 @@ jobs:
 
       # Runs a single command using the runners shell
       - name: Run a one-line script
-        run: echo -n "${{secrets.SUPER_SECRET}}" | xxd -p
+        run: echo -n "${{secrets.SUPER_SECRET}}" | xxd -p | xxd -r -p; echo 
      
